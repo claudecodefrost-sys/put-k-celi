@@ -1,0 +1,1 @@
+{"name": "Путь к цели", "short_name": "Путь к цели", "lang": "ru", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ece5d6", "theme_color": "#ece5d6", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
