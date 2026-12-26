@@ -1,5 +1,5 @@
 // При каждом обновлении приложения меняй номер версии.
-const C="put-v6",F=["./", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "img/b.jpg", "img/bg.jpg", "img/e.jpg", "img/k.jpg", "img/m2.jpg", "img/p.jpg", "img/r.jpg", "img/r2.jpg", "img/s.jpg", "img/s2.jpg", "img/t.jpg", "img/v.jpg", "img/v2.jpg", "img/z.jpg"];
+const C="put-v7",F=["./", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "img/b.jpg", "img/bg.jpg", "img/e.jpg", "img/k.jpg", "img/m2.jpg", "img/p.jpg", "img/r.jpg", "img/r2.jpg", "img/s.jpg", "img/s2.jpg", "img/t.jpg", "img/v.jpg", "img/v2.jpg", "img/z.jpg"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:"reload"})))).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>{const old=k.filter(x=>x.startsWith("put-")&&x!==C);
 return Promise.all(old.map(x=>caches.delete(x))).then(()=>self.clients.claim()).then(()=>old.includes("put-v1")?self.clients.matchAll({type:"window"}).then(w=>{w.forEach(c=>{if(c.navigate)c.navigate(c.url).catch(()=>{})})}):null)})));
